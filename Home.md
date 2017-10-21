@@ -4,5 +4,5 @@ Welcome to the recipes wiki!
 
 Recipe Heroku (link not yet active)
 
-* [MVP List](https://github.com/bdberm/recipes/wiki/mvp-lisst) 
+* [MVP List](https://github.com/bdberm/recipes/wiki/mvp-list) 
 
