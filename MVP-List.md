@@ -25,7 +25,7 @@ Recipes, a clone of the New York Times Cooking site, is an application that allo
     * Users can search within their own recipe box
     * Results will begin to show in a dropdown as the user types in search bar based on their input
 
-**Bonus
+##Bonus
 
 8. Tags / Categories
     * Recipes will be tagged with various category tags and they will be displayed on a recipe show page
