@@ -32,6 +32,8 @@
         numRatings: 108,
         overallRating: 4.5,
         tags: ['Italian', 'Basil', 'Pasta'],
+        ///used to know whether to display a save or unsave button/flag
+        current_user_saved: false
       },
     },
     comments: {
