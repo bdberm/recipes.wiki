@@ -100,7 +100,7 @@
 | title | string | not null, unique |
 | description | string | not null |
 
-### collection_Recipes
+### collection_recipes
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | primary key, not null, unique |
