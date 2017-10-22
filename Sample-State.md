@@ -1,6 +1,6 @@
 # Sample State
 
-`
+
 {
  entities: {
    users: {
@@ -66,4 +66,3 @@
    dropdown: [settings, search],
  }
 }
-`
