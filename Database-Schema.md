@@ -58,6 +58,66 @@
 | content | string | not null |
 | order | integer | not null |
 
+### recipe_saves
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | primary key, not null, unique |
+| recipe_id | integer | foreign key (recipes), not null |
+| user_id | integer | foreign key (recipes), not null |
+
+### recipe_ratings
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | primary key, not null, unique |
+| recipe_id | integer | foreign key (recipes), not null |
+| user_id | integer | foreign key (recipes), not null |
+| rating | integer | not null, between 1-5|
+
+### recipes_marked_cooked
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | primary key, not null, unique |
+| recipe_id | integer | foreign key (recipes), not null |
+| user_id | integer | foreign key (recipes), not null |
+
+### tags
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | primary key, not null, unique |
+| content | string | not null, unique | 
+
+### recipe_tags
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | primary key, not null, unique |
+| recipe_id | integer | foreign key (recipes), not null |
+| tag_id | integer | foreign key (tags), not null |
+
+### collections
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | primary key, not null, unique |
+| title | string | not null, unique |
+| description | string | not null |
+
+### collection_Recipes
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | primary key, not null, unique |
+| recipe_id | integer | foreign key (recipes), not null |
+| collection_id | integer | foreign key (collections), not null |
+
+ 
+
+
+
+
+
+
+
+
+
+
 
 
 
