@@ -6,4 +6,5 @@ Recipe Heroku (link not yet active)
 
 * [MVP List](https://github.com/bdberm/recipes/wiki/mvp-list) 
 * [Component Hierarchy](https://github.com/bdberm/recipes/wiki/React-Component-Hierarchy) 
+* [Database Schema](https://github.com/bdberm/recipes/wiki/Database-Schema)
 
