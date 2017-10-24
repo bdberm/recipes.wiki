@@ -71,7 +71,7 @@
 | user_id | integer | foreign key (recipes), not null |
 | rating | integer | not null, between 1-5|
 
-### recipes_marked_cooked
+### recipes_cooked
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | primary key, not null, unique |
