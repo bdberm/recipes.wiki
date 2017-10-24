@@ -5,7 +5,7 @@
 | ----------- | --------- | ------- |
 | id | integer | primary key, not null, unique |
 | email | string | not null, unique |
-| password_digets | string | not null |
+| password_digest | string | not null |
 | session_token | string | not null |
 
 ### recipes
