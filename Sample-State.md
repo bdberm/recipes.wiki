@@ -5,18 +5,7 @@
       1: {
         username: 'bdberm',
         savedRecipeIds: [101, 230, 781],
-      },
-    },
-    authors: {
-      1: {
-        id: 1,
-        name: 'Mark Bittman',
-        authoredRecipeIds: [22,18,30,70,21,57,180,279,589],
-      },
-      2: {
-        id: 2,
-        name: 'Melissa Clark',
-        authoredRecipeIds: [45,233,456,467, 499]
+        authoredRecipeIds: [111,959]
       },
     },
     recipes: {
