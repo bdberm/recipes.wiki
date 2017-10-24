@@ -8,12 +8,6 @@
 | password_digets | string | not null |
 | session_token | string | not null |
 
-### authors
-| column name | data type | details |
-| ----------- | --------- | ------- |
-| id | integer | primary key, not null, unique |
-| name | string | not null, unique |
-
 ### recipes
 | column name | data type | details |
 | ----------- | --------- | ------- |
