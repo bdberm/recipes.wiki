@@ -13,7 +13,6 @@
 | ----------- | --------- | ------- |
 | id | integer | primary key, not null, unique |
 | name | string | not null, unique |
-| image_url | string | not null, unique |
 
 ### recipes
 | column name | data type | details |
@@ -24,7 +23,6 @@
 | time_minutes | int | not null |
 | description | string | not null |
 | featured | boolean | not null, default: false |
-| image_url | string | not null, unique |
 
 ### comments
 | column name | data type | details |
