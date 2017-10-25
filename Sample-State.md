@@ -3,6 +3,7 @@
   entities: {
     users: {
       1: {
+        id: 1,
         username: 'bdberm',
         savedRecipeIds: [101, 230, 781],
         authoredRecipeIds: [111,959]
