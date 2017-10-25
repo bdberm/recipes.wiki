@@ -16,7 +16,7 @@
 | title | string | not null|
 | yield | string | not null |
 | time_minutes | int | not null |
-| description | string | not null |
+| description | string | |
 | featured | boolean | not null, default: false |
 
 ### comments
