@@ -12,7 +12,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | primary key, not null, unique |
-| author_id | integer | foreign key (users) not null, unique |
+| author_id | integer | foreign key (users) not null|
 | yield | string | not null |
 | time_minutes | int | not null |
 | description | string | not null |
