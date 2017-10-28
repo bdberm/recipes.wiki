@@ -11,6 +11,8 @@ N.B.: All features include smooth, bug-free navigation and adequate and appropri
 5. Save Functionality / Personalized Recipe Box
     * Users can save any recipe from and index or show view to their "Recipe Box"
     * Adequate styling of the user's recipe box view
+    * Users can un-save recipes they have already saved from index or show view
+    * save/un-save buttons/labels correctly indicate whether or not the user has currently saved a recipe
 6. Comments
     * Users can create and post comments on any recipe's show page
     * Users can view all the comments that have been posted on that recipe
