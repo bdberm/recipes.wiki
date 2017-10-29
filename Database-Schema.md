@@ -26,6 +26,7 @@
 | user_id | integer | foreign key (users), not null |
 | recipe_id | integer | foreign key (recipes), not null | 
 | parent_id | integer | foreign key (comments) |
+| comment_name | string | not null |
 | body | string | not null |
 
 ### comment_likes
