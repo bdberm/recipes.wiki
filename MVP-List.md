@@ -19,7 +19,7 @@ N.B.: All features include smooth, bug-free navigation and adequate and appropri
     * A user can delete their own comment
 7. Recipe Search
     * Users can search for recipes with any keyword in the top search bar.
-    * Search results will incorporate recipes' title and ingredients
+    * Search results will incorporate recipes' titles
   
 ## Bonus
 
