@@ -59,7 +59,7 @@
 | recipe_id | integer | foreign key (recipes), not null |
 | user_id | integer | foreign key (recipes), not null |
 
-### recipe_ratings
+### ratings
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | primary key, not null, unique |
