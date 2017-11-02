@@ -22,19 +22,22 @@ N.B.: All features include smooth, bug-free navigation and adequate and appropri
     * Search results will incorporate recipes' titles
   
 ## Bonus
-
-8. Tags / Categories
+8. Ratings
+    * Users can rate recipes on a 1-5 star scale
+    * Users can view the number of ratings and average rating for any recipe
+    * Users can change their rating once they have made one
+9. Tags / Categories
     * Recipes will be tagged with various category tags and they will be displayed on a recipe show page
     * Tags will be incorporated into recipe search
     * A user can click to a tag, which will bring up an index view of recipes that share the tag
-9. Mark as Cooked
+10. Mark as Cooked
     * Users can click to indicate they have already cooked a given recipe on its show page
     * Smooth bug-free navigation
     * Adequate and appropriate seeds to demonstrate
-10. Comment Replies
+11. Comment Replies
     * Users can reply to comments with their own comments
     * Replies are visually nested under their parent comments in the comments container
-11. Comment Likes
+12. Comment Likes
     * Users can like comments
     * The number of likes a comment has is displayed in the recipe show page alongside the comment
     * The order of comments displayed on a recipe show page is determined by the number of likes
